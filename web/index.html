@@ -1,40 +1,26 @@
-<!doctype html>
-<html lang="en-CA" data-theme="forest">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="{{DESCRIPTION}}">
-  <title>{{TITLE}} · CoolCode</title>
-  <link rel="stylesheet" href="./style.css">
-  <script type="module" src="./app.mjs"></script>
-  {{VISIT_COUNTER}}
-</head>
-<body data-tool-id="{{TOOL_ID}}">
-  <a class="skip" href="#main">Skip to content</a>
-  <header><a href="https://coolcode.ca/">← CoolCode.ca</a><a href="{{SOURCE_URL}}">Source &amp; instructions ↗</a></header>
-  <main id="main">
-    <h1>{{TITLE}}</h1>
-    <p class="intro">{{DESCRIPTION}}</p>
-    {{COMMITMENTS}}
-    <section aria-labelledby="example-title">
-      <h2 id="example-title">Remove duplicate lines</h2>
-      <p>Edit the city names or paste your own list, one item per line. The first copy of each line keeps its place.</p>
-      <p id="status" role="status" aria-live="polite">3 unique lines. 1 duplicate removed.</p>
-      <div class="panels">
-        <div><label for="input">Original lines</label><textarea id="input" rows="5" maxlength="100000" spellcheck="false" placeholder="Paste one item per line">Halifax
-Langley
-Halifax
-Vancouver</textarea></div>
-        <div><label for="output">Cleaned lines</label><textarea id="output" rows="5" readonly spellcheck="false">Halifax
-Langley
-Vancouver</textarea></div>
-      </div>
-      <div class="actions"><button id="sample" type="button">Restore example</button><button id="clear" type="button">Clear</button><button id="copy" type="button" hidden>Copy result</button></div>
-      <noscript><p>This tool needs JavaScript to process your text. The source is available above.</p></noscript>
-    </section>
-    <!-- common-use-links -->
-    <aside aria-label="Privacy"><strong>Stays on your device.</strong> The browser processes your text in this tab. Reloading clears it.</aside>
-  </main>
-  <footer>Part of <a href="https://coolcode.ca/">the CoolCode collection</a>. {{ISSUE_LINK}}</footer>
-</body>
-</html>
+<!doctype html><html lang="en-CA" data-theme="cobalt"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer">
+<meta name="description" content="{{DESCRIPTION}}"><title>Which Canadian institutions support Real-Time Rail transfers? · CoolCode</title>
+<link rel="icon" type="image/svg+xml" href="./icon.svg"><link rel="stylesheet" href="./style.css">
+<script type="module" src="./app.mjs"></script>{{VISIT_COUNTER}}</head><body data-tool-id="{{TOOL_ID}}">
+<a class="skip" href="#main">Skip to content</a><header class="top"><a href="https://coolcode.ca/">← CoolCode.ca</a><a href="#sources">Sources &amp; methods ↓</a></header>
+<main id="main"><div class="intro"><div><div class="eyebrow">Canadian payments / RTR</div><h1>{{TITLE}}</h1><p>Look up an institution to see how it settles payments and what customers can send or receive.</p>{{COMMITMENTS}}</div>
+<label class="arch">Saved edition<select id="capture"></select></label></div><p id="error" role="alert" class="error" hidden></p>
+<noscript>Enable JavaScript to explore the saved records, or open the original sources below.</noscript>
+<section class="controls"><label>Find a participant<input id="query" type="search" placeholder="Try KOHO, Wealthsimple or 352"></label><label>Settlement role<select id="filter"></select></label><button id="clear">Show everyone</button></section>
+<div class="rail"><div class="box directory"><div class="eyebrow" id="count" aria-live="polite"></div><div id="roster"></div></div>
+<div id="panel" class="box" aria-live="polite"><div class="eyebrow" id="category"></div><h2 id="institution">KOHO Financial Inc.</h2>
+<div class="route"><div><small>Institution</small><strong id="number"></strong></div><svg viewBox="0 0 100 40" aria-hidden="true"><path d="M2 14H94L82 4M98 26H6L18 36" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" fill="none"/></svg><div><small>Settlement</small><strong id="role"></strong></div></div>
+<p id="meaning"></p><div class="rule"></div><h3>What can customers do?</h3><div id="products"></div>
+<div class="links"><a id="official">Check the directory ↗</a><a href="/bankfamily/">Find a banking brand</a></div></div></div>
+<section class="box"><div class="eyebrow">Compared with the previous saved edition</div><h2 id="delta"></h2><div id="differences"></div></section>
+<section><h2>How the rollout works</h2><div class="steps">
+<div><b>Nov 9, 2026</b>Launch with eight participating organizations.</div><div><b>Q1 2027 target</b>First group moves Interac e-Transfer clearing and settlement.</div><div><b>Q2 2027 target</b>Additional migration participants.</div><div><b>Q3 2027 target</b>Initial launch groups reach full transaction volumes.</div></div></section>
+<div class="links"><a id="permalink" href="#">Link to this selection</a><a id="download" download>Edition data (JSON)</a><button class="primary" id="csv">Download CSV</button></div><!-- common-use-links -->
+<small>Last successful source check <span id="checked"></span> UTC. The edition selector keeps each changed dataset. To share a snapshot, copy the selection link.</small>
+<section class="method" id="sources"><h2>Membership and customer access</h2><p>The <a href="https://www.payments.ca/payment-resources/directories?field_directory_type=215">Payments Canada RTR directory</a> identifies participants by institution number and settlement role. The dates above come from the <a href="https://www.payments.ca/canada-launches-real-time-rail-bringing-247-payment-infrastructure-national-economy">launch announcement</a> and <a href="https://www.payments.ca/systems-services/payment-systems/real-time-rail-payment-system/testing-and-launch">rollout plan</a>. Targets can move.</p>
+<p>A network connection alone tells us very little about a particular app. For example, on December 11, 2026, <a href="https://help.koho.ca/en_us/what-are-real-time-rail-transfers-rknHE0s6Me">KOHO documented receiving transfers</a> while sending was still unavailable. Manually reviewed product notes apply to the named product and date only. Confirm current features with your provider.</p>
+<p>The daily check saves new editions when the directory or reviewed evidence changes. First appearance is an observation date. A missing listing may reflect naming, eligibility or timing. Existing Interac services can work independently of a particular provider’s rollout.</p>
+<div class="links"><a href="/registrationcheck/">Check a payment provider</a><a href="/accountcheck/">Compare account fees</a><a href="/obsiledger/">Explore complaints</a></div>
+<h3>Privacy</h3><p>Search and selections stay in this tab. A shared link contains the selected public record. No account or personal information is required.</p></section></main>
+<footer class="end"><span>By Jeffrey Dyer</span><a href="{{SOURCE_URL}}">Source &amp; setup</a>{{ISSUE_LINK}}</footer></body></html>

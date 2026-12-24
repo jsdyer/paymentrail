@@ -1,0 +1,42 @@
+{
+  "directory": "https://www.payments.ca/payment-resources/directories?field_directory_type=215",
+  "launch": "https://www.payments.ca/canada-launches-real-time-rail-bringing-247-payment-infrastructure-national-economy",
+  "plan": "https://www.payments.ca/systems-services/payment-systems/real-time-rail-payment-system/testing-and-launch",
+  "aliases": {
+    "241": [
+      "Bank of America",
+      "BofA"
+    ],
+    "352": [
+      "DCBank"
+    ],
+    "707": [
+      "Paramount Commerce"
+    ],
+    "706": [
+      "KOHO"
+    ],
+    "621": [
+      "Peoples Trust"
+    ],
+    "385": [
+      "Questbank"
+    ],
+    "710": [
+      "DoBusiness.com"
+    ],
+    "703": [
+      "Wealthsimple"
+    ]
+  },
+  "productNotes": [
+    {
+      "id": "706",
+      "date": "2026-12-11",
+      "scope": "KOHO account",
+      "send": "Unavailable",
+      "receive": "Available",
+      "url": "https://help.koho.ca/en_us/what-are-real-time-rail-transfers-rknHE0s6Me"
+    }
+  ]
+}

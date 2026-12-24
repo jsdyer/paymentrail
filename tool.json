@@ -1,16 +1,25 @@
 {
-  "id": "coolcode-tool-template",
-  "title": "CoolCode Tool Starter",
-  "description": "A browser-only example that trims lines and removes exact duplicates.",
-  "category": "security",
-  "tags": ["text", "lines", "duplicates"],
-  "icon": "scan-search",
-  "url": "/coolcode-tool-template/",
-  "source": "https://github.com/jsdyer/coolcode-tool-template",
+  "id": "paymentrail",
+  "title": "Payment Rail",
+  "description": "Look up Canadian Real-Time Rail participants. Check settlement roles, directory changes and separate evidence for sending and receiving money.",
+  "category": "money",
+  "tags": [
+    "Real-Time Rail",
+    "instant payments",
+    "Payments Canada",
+    "banking",
+    "Interac",
+    "KOHO",
+    "settlement",
+    "Wealthsimple"
+  ],
+  "icon": "wallet",
+  "url": "/paymentrail/",
+  "source": "https://github.com/jsdyer/paymentrail",
   "hosting": "project",
   "access": "browser",
   "data_info": {
-    "mode": "local",
-    "detail": "The browser reads the text you paste and compares its lines."
+    "mode": "snapshot",
+    "detail": "Payments Canada lists system participants and settlement roles. Separately dated provider notices describe customer access."
   }
 }
